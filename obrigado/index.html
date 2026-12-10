@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Quase lá · Workshop De Volta ao Lar</title>
+<meta name="theme-color" content="#F1E9DE">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+<style>
+/* v3 (2026-12-10): clara, bege predominante. Não publicada: falta o link do grupo do WhatsApp. */
+:root{--bege:#F1E9DE;--card:#FAF6F0;--titulo:#1F1A17;--texto:#3A322C;--texto-suave:#4A4038;--texto-fraco:#6B5A4C;--taupe:#6E5643;--taupe-medio:#8C6E55;
+  --serif:"Libre Baskerville", Georgia, "Times New Roman", serif;--logo:"Cormorant Garamond", "Libre Baskerville", Georgia, serif}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100dvh;background:var(--bege);color:var(--texto);font-family:var(--serif);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip;display:flex;flex-direction:column}
+body::before{content:"";position:fixed;width:560px;height:560px;left:50%;top:-180px;transform:translateX(-50%);background:radial-gradient(circle,rgba(168,139,110,.26) 0%,rgba(168,139,110,.08) 40%,transparent 70%);filter:blur(50px);pointer-events:none;z-index:0}
+h1,p{margin:0}
+main{position:relative;z-index:1;flex:1;width:100%;max-width:520px;margin:0 auto;padding:30px 20px 48px;text-align:center}
+.logo{font-family:var(--logo);font-weight:300;font-size:30px;line-height:1;letter-spacing:.04em;color:var(--titulo);white-space:nowrap}
+.cartao{margin-top:40px;padding:36px 24px 32px;border-radius:22px;border:1px solid rgba(110,86,67,.24);
+  background:radial-gradient(circle at 26% 30%,rgba(168,139,110,.16),transparent 40%),var(--card);box-shadow:0 30px 60px -34px rgba(110,86,67,.5)}
+h1{font-size:30px;line-height:1.25;font-weight:400;letter-spacing:-1px;color:var(--titulo)}
+h1 em{display:block;color:var(--taupe-medio)}
+.progresso{margin-top:28px}
+.progresso__topo{display:flex;justify-content:space-between;font-size:10.5px;letter-spacing:3px;text-transform:uppercase;color:var(--texto-fraco)}
+.progresso__trilho{margin-top:10px;height:8px;border-radius:99px;background:rgba(110,86,67,.12);overflow:hidden}
+.progresso__barra{width:80%;height:100%;border-radius:99px;background:linear-gradient(90deg,#6E5643 0%,#A88B6E 60%,#D8C0A8 100%)}
+.texto{margin-top:28px;font-size:16px;line-height:1.7;color:var(--titulo)}
+.texto--suave{margin-top:12px;font-size:14.5px;line-height:1.65;color:var(--texto-suave)}
+.botao{position:relative;z-index:0;display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;margin-top:30px;padding:15px 18px;border-radius:20px;overflow:hidden;text-decoration:none;
+  background:linear-gradient(90deg,#6E5643 0%,#A88B6E 50%,#6E5643 100%);box-shadow:0 8px 20px -6px rgba(110,86,67,.45),0 0 24px rgba(168,139,110,.22);
+  color:#FFF8EF;font-family:var(--serif);font-weight:700;font-size:15px;line-height:1.35;letter-spacing:.4px;text-shadow:0 1px 2px rgba(40,28,20,.45)}
+.botao::before{content:"";position:absolute;top:-30%;left:-25%;width:50px;height:160%;opacity:0;background:rgba(255,248,239,.7);box-shadow:0 0 32px 18px rgba(255,248,239,.3);transform:skewX(-28deg);mix-blend-mode:plus-lighter;animation:brilho 3s linear infinite;pointer-events:none;z-index:1}
+.botao span{position:relative;z-index:2}
+.botao:focus-visible{outline:2px solid var(--taupe);outline-offset:3px}
+@keyframes brilho{0%{opacity:0;left:-25%}35%{opacity:.75}100%{opacity:0;left:125%}}
+.pendente{display:inline-block;margin-top:14px;font-size:12.5px;line-height:1.4;padding:3px 9px;border:1px dashed currentColor;border-radius:6px;color:#7A5A3A;background:rgba(110,86,67,.1)}
+footer{position:relative;z-index:1;padding:28px 20px 36px;text-align:center;font-size:10px;letter-spacing:2.7px;text-transform:uppercase;color:var(--texto-fraco)}
+@media (prefers-reduced-motion:reduce){.botao::before{animation:none;opacity:0}}
+</style>
+</head>
+<body>
+<main>
+  <span class="logo">Noelle Lourenzo</span>
+  <div class="cartao">
+    <h1>Quase lá. <em>Falta só 1 passo.</em></h1>
+    <div class="progresso" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Inscrição 80% concluída">
+      <div class="progresso__topo"><span>Inscrição</span><span>80%</span></div>
+      <div class="progresso__trilho"><div class="progresso__barra"></div></div>
+    </div>
+    <p class="texto">Entra no nosso grupo do WhatsApp. É por lá que chega o link de cada noite do Workshop De Volta ao Lar.</p>
+    <p class="texto--suave">É também a nossa comunidade, com mais de 50 mulheres.</p>
+    <a class="botao" href="https://chat.whatsapp.com/Ff25JDv6Fk579MPStXYxnb"><span>Entrar no grupo e receber o link da 1ª noite</span></a>
+    <span class="pendente">[INSERIR link do grupo do WhatsApp do workshop]</span>
+  </div>
+</main>
+<footer>Noelle Lourenzo · © 2026 · Todos os direitos reservados</footer>
+</body>
+</html>
