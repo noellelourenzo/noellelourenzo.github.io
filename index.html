@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Workshop De Volta ao Lar · Noelle Lourenzo</title>
+<meta name="description" content="Workshop De Volta ao Lar: 3 noites ao vivo, 18, 19 e 20 de dezembro, online, R$17. Para a mulher que quer entender de onde vêm os ciclos que se repetem na vida dela.">
+<meta name="theme-color" content="#F1E9DE">
+<meta property="og:title" content="Workshop De Volta ao Lar · Noelle Lourenzo">
+<meta property="og:description" content="3 noites ao vivo · 18, 19 e 20 de dezembro · online · R$17">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="img/topo-640.webp" imagesrcset="img/topo-640.webp 640w, img/topo-1066.webp 1066w" imagesizes="(min-width: 960px) 50vw, 100vw" fetchpriority="high">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+<style>
+/* v3 (2026-12-10): página clara, bege predominante. v2 escura em _Arquivo/2026-12-10-v2-escura/ */
+:root{
+  --bege:#F1E9DE; --areia:#E6D9C7; --card:#FAF6F0; --escuro:#1F1A17; --escuro2:#2A231E;
+  --titulo:#1F1A17; --texto:#3A322C; --texto-suave:#4A4038; --texto-fraco:#6B5A4C;
+  --taupe:#6E5643; --taupe-medio:#8C6E55; --taupe-claro:#A88B6E; --nude:#D8C0A8; --creme:#F7F1E8;
+  --borda:rgba(110,86,67,.2);
+  --serif:"Libre Baskerville", Georgia, "Times New Roman", serif;
+  --logo:"Cormorant Garamond", "Libre Baskerville", Georgia, serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bege);color:var(--texto);font-family:var(--serif);font-size:16px;line-height:1.5;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+em{font-style:italic}
+.wrap{width:100%;max-width:680px;margin:0 auto;padding:0 20px}
+.areia{background:var(--areia)}
+
+/* ---------- logo ---------- */
+.logo{font-family:var(--logo);font-weight:300;font-size:30px;line-height:1;letter-spacing:.04em;color:var(--titulo);text-decoration:none;white-space:nowrap}
+
+/* ---------- rótulos e etiquetas ---------- */
+.rotulo{font-size:11px;line-height:1.5;letter-spacing:7px;text-transform:uppercase;color:var(--taupe);margin-bottom:22px}
+.etiqueta{display:inline-flex;align-items:center;gap:9px;height:33px;padding:2px 26px;border-radius:30px;background:rgba(110,86,67,.09);font-size:10px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--taupe)}
+.etiqueta::before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor}
+.etiqueta--contorno{background:transparent;border:2px solid rgba(110,86,67,.55);padding:5px 22px;height:auto;font-weight:400;letter-spacing:3.8px;color:var(--titulo)}
+.etiqueta--contorno::before{display:none}
+.etiqueta--escura{background:var(--escuro);color:var(--nude)}
+
+/* ---------- títulos ---------- */
+.titulo{text-wrap:balance;font-size:24px;line-height:1.5;font-weight:400;color:var(--titulo);letter-spacing:-.2px}
+.titulo em{color:var(--taupe-medio)}
+.corpo{font-size:15.5px;line-height:1.72;color:var(--texto)}
+.corpo + .corpo{margin-top:16px}
+.centro{text-align:center}
+
+/* ---------- botão ---------- */
+.botao{position:relative;z-index:0;display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;padding:15px 18px;border-radius:20px;overflow:hidden;text-decoration:none;
+  background:linear-gradient(90deg,#6E5643 0%,#A88B6E 50%,#6E5643 100%);
+  box-shadow:0 8px 20px -6px rgba(110,86,67,.45),0 0 24px rgba(168,139,110,.22);
+  color:#FFF8EF;font-family:var(--serif);font-weight:700;font-size:16px;line-height:1.2;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 2px rgba(40,28,20,.45);transition:box-shadow .3s, transform .3s}
+.botao::before{content:"";position:absolute;top:-30%;left:-25%;width:50px;height:160%;opacity:0;background:rgba(255,248,239,.7);box-shadow:0 0 32px 18px rgba(255,248,239,.3);transform:skewX(-28deg);mix-blend-mode:plus-lighter;animation:brilho 3s linear infinite;pointer-events:none;z-index:1}
+.botao span{position:relative;z-index:2}
+.botao:hover{box-shadow:0 10px 24px -6px rgba(110,86,67,.55),0 0 34px rgba(168,139,110,.36)}
+.botao:active{transform:scale(.99)}
+.botao:focus-visible{outline:2px solid var(--taupe);outline-offset:3px}
+.botao--pilula{border-radius:999px}
+@keyframes brilho{0%{opacity:0;left:-25%}35%{opacity:.75}100%{opacity:0;left:125%}}
+
+/* ---------- revelação ao rolar (desfoque -> nítido) ---------- */
+.js .rv{opacity:0;filter:blur(7px);transform:translateY(22px);transition:opacity .75s ease,filter .75s ease,transform .75s cubic-bezier(.22,1,.36,1);transition-delay:var(--d,0ms)}
+.js .rv.on{opacity:1;filter:blur(0);transform:none}
+
+/* =============== 1 · TOPO =============== */
+.topo{position:relative;background:var(--bege);text-align:center;overflow:hidden}
+.topo__texto{position:relative;z-index:2;padding:26px 20px 0;max-width:560px;margin:0 auto}
+.topo__logo{display:inline-block;margin-bottom:26px;font-size:32px}
+.topo h1{text-wrap:balance;font-size:34px;line-height:1.2;letter-spacing:-1.4px;font-weight:400;color:var(--titulo)}
+.topo h1 em{display:block;color:var(--taupe-medio)}
+.topo__sub{margin-top:20px;font-size:18px;line-height:28px;color:var(--texto)}
+.topo__sub b{font-weight:700;font-style:italic;color:var(--titulo)}
+.topo__info{margin:20px auto 0;font-size:11px;line-height:1.9;letter-spacing:2.6px;text-transform:uppercase;color:var(--texto-fraco)}
+.topo__cta{margin-top:24px}
+.topo__foto{position:relative;margin-top:12px;aspect-ratio:4/5;max-height:560px;width:100%;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0,rgba(0,0,0,.35) 14%,#000 34%,#000 62%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,rgba(0,0,0,.35) 14%,#000 34%,#000 62%,transparent 100%)}
+.topo__foto img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+
+/* =============== 2 · VOCÊ JÁ SENTIU =============== */
+.sentiu{position:relative;padding:56px 0 72px;overflow:hidden}
+.sentiu::before{content:"";position:absolute;width:520px;height:520px;right:-170px;top:40px;background:radial-gradient(circle,rgba(168,139,110,.22) 0%,rgba(168,139,110,.08) 38%,transparent 70%);filter:blur(50px);pointer-events:none}
+.sentiu .wrap{position:relative}
+.sentiu .titulo{line-height:1.1;font-size:24px}
+.sentiu .titulo em{display:block;margin-top:14px}
+.sentiu .corpo{margin-top:26px}
+.citacao{margin-top:30px;padding:24px 24px 24px 26px;background:var(--card);border-left:3px solid var(--taupe-medio);box-shadow:0 18px 42px -22px rgba(110,86,67,.45)}
+.citacao p{font-size:17px;line-height:1.6;font-style:italic;color:var(--titulo)}
+
+/* =============== 3 · HISTÓRIA =============== */
+.historia{padding:56px 0 80px}
+.historia .corpo{margin-top:26px}
+.destaque{margin-top:26px;padding:4px 0 4px 18px;border-left:2px solid var(--taupe-medio)}
+.destaque p{font-size:17px;line-height:1.55;font-style:italic;color:var(--titulo)}
+.historia__foto{margin-top:36px;border-radius:15px;overflow:hidden;aspect-ratio:2/3;max-height:520px;width:100%;box-shadow:0 24px 50px -28px rgba(60,40,25,.45)}
+.historia__foto img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.virada{margin-top:52px}
+.virada .titulo{margin-top:22px}
+
+/* =============== 4 · BLOCO DE FRASE =============== */
+.frase{position:relative;padding:70px 0 90px;overflow:hidden}
+.frase .wrap{position:relative}
+.frase__card{position:relative;padding:34px 22px 32px;border-radius:40px;text-align:center;
+  background:radial-gradient(58% 44% at 50% 88%,rgba(168,139,110,.22) 0%,rgba(250,246,240,0) 100%),var(--card);
+  border:1px solid rgba(110,86,67,.22);box-shadow:inset 0 0 0 4px rgba(255,255,255,.55),0 30px 60px -34px rgba(110,86,67,.5)}
+.frase__card .titulo{font-size:25px}
+.frase__card .titulo em{display:block}
+.frase__card .corpo{margin-top:22px}
+.frase::before{content:"";position:absolute;left:50%;top:50%;width:460px;height:460px;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(168,139,110,.28) 0%,transparent 65%);filter:blur(40px);pointer-events:none}
+
+/* =============== 5 · O WORKSHOP (noites) =============== */
+.workshop{padding:40px 0 80px}
+.cabeca{text-align:center;max-width:720px;margin:0 auto}
+.cabeca .titulo{margin-top:22px}
+.cabeca .titulo em{display:block}
+.painel{margin-top:34px;background:var(--areia);border-radius:28px;padding:30px 14px 34px}
+.noites{display:grid;gap:18px}
+.noite{position:relative;overflow:hidden;padding:26px 20px 28px;border-radius:20px;border:1px solid var(--borda);
+  background:radial-gradient(120% 70% at 0% 0%,rgba(168,139,110,.16) 0%,transparent 55%),var(--card);box-shadow:0 14px 30px -22px rgba(60,40,25,.35)}
+.noite__rot{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--taupe)}
+.noite__num{font-size:42px;line-height:.95;font-weight:700;font-style:italic;letter-spacing:-2.1px;color:var(--taupe-medio);margin-top:4px}
+.noite__data{margin-top:14px;font-size:10.5px;letter-spacing:3px;text-transform:uppercase;color:var(--texto-fraco)}
+.noite h3{text-wrap:balance;margin-top:10px;font-size:21px;line-height:1.2;font-weight:400;letter-spacing:-.42px;color:var(--titulo)}
+.noite__desc{margin-top:12px;font-size:15px;line-height:1.55;color:var(--texto-suave)}
+
+/* =============== 6 · O QUE MUDA =============== */
+.muda{padding:64px 0 80px}
+.muda .painel{background:transparent;padding-left:0;padding-right:0}
+.beneficios{display:grid;gap:14px}
+.beneficio{position:sticky;top:calc(84px + var(--i,0) * 14px);padding:20px 18px 22px;border-radius:18px;border:1px solid var(--borda);background:var(--card);box-shadow:0 -10px 30px rgba(60,40,25,.08)}
+.beneficio__icone{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;border:1px solid rgba(110,86,67,.35);box-shadow:0 0 28px rgba(168,139,110,.16),inset 0 0 20px rgba(168,139,110,.1);font-style:italic;font-size:15px;color:var(--taupe)}
+.beneficio p{margin-top:16px;font-size:19px;line-height:1.35;letter-spacing:-.3px;color:var(--titulo)}
+
+/* =============== 7 · PARA QUEM É =============== */
+.quem-e{padding:64px 0 80px}
+.quem-e__painel{padding:44px 26px 30px;text-align:center;border:1px solid var(--borda);background:radial-gradient(90% 50% at 50% 0%,rgba(168,139,110,.2) 0%,transparent 70%),var(--card)}
+.quem-e__painel .rotulo{margin-bottom:18px}
+.quem-e__painel .titulo{font-size:28px;line-height:1.45}
+.quem-e__painel .titulo b{font-weight:700;font-style:italic}
+.lista{list-style:none;margin:26px 0 0;padding:0}
+.lista li{padding:22px 4px;border-bottom:1px solid var(--borda);font-size:14.5px;line-height:1.45;color:var(--texto)}
+.lista li:last-child{border-bottom:0}
+.lista svg{display:block;margin:0 auto 12px;width:18px;height:18px;color:var(--taupe-medio)}
+
+/* =============== 8 · PREÇO (bloco escuro de contraste) =============== */
+.preco{padding:72px 0 90px}
+.preco__card{max-width:440px;margin:0 auto;padding:40px 28px 34px;border-radius:22px;border:1px solid rgba(110,86,67,.75);text-align:center;color:var(--creme);
+  background:radial-gradient(circle at 26% 56%,rgba(168,139,110,.16),transparent 34%),linear-gradient(145deg,#2A231E 0%,#1A1513 100%);box-shadow:0 30px 60px -30px rgba(40,28,20,.6)}
+.preco__rot{font-size:11px;line-height:1.6;letter-spacing:3.08px;text-transform:uppercase;color:rgba(247,241,232,.72)}
+.preco__valor{margin-top:16px;font-size:65px;line-height:.9;font-weight:400;letter-spacing:-4px;color:var(--nude)}
+.preco__card .botao{margin-top:28px}
+.preco__sep{height:1px;margin:28px 0 24px;background:rgba(255,255,255,.12)}
+.preco__nota{font-size:13.5px;line-height:1.6;color:rgba(247,241,232,.74);text-align:left}
+
+/* =============== 9 · QUEM SOU EU =============== */
+.sou{padding:56px 0 64px}
+.sou__foto{width:100%;max-width:335px;aspect-ratio:1;margin:0 auto;border-radius:50%;overflow:hidden;box-shadow:0 24px 50px -28px rgba(60,40,25,.5)}
+.sou__foto img{width:100%;height:100%;object-fit:cover}
+.sou__texto{margin-top:30px}
+.sou .rotulo{font-size:12px;letter-spacing:5.8px;font-weight:700;color:var(--taupe);margin-bottom:6px}
+.sou__nome{font-size:38px;line-height:1.5;font-weight:400;color:var(--titulo)}
+.sou__nome em{font-weight:700;color:var(--titulo)}
+.sou__cred{margin-top:6px;font-size:10px;line-height:2.2;letter-spacing:2.4px;font-weight:700;text-transform:uppercase;color:var(--taupe)}
+.sou__bio{margin-top:20px;font-size:16px;line-height:1.7;color:var(--texto)}
+.sou__bio em{color:var(--taupe);font-weight:700}
+
+/* =============== 10 · DÚVIDAS =============== */
+.duvidas{padding:56px 0 72px}
+.faq{margin-top:30px;display:grid;gap:10px}
+.faq details{border-radius:16px;border:1px solid rgba(110,86,67,.24);background:var(--card);box-shadow:0 10px 28px rgba(60,40,25,.07);overflow:hidden}
+.faq summary{list-style:none;display:flex;align-items:center;gap:14px;padding:22px 16px;cursor:pointer;font-size:15px;line-height:1.3;letter-spacing:-.3px;color:var(--titulo)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:focus-visible{outline:2px solid var(--taupe);outline-offset:-4px;border-radius:16px}
+.faq__q{flex:0 0 22px;height:22px;border-radius:50%;border:1.5px solid var(--taupe-medio);display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--taupe)}
+.faq__t{flex:1}
+.faq__mais{flex:0 0 auto;font-size:22px;line-height:1;color:var(--taupe);transition:transform .3s}
+.faq details[open] .faq__mais{transform:rotate(45deg)}
+.faq__r{padding:0 18px 20px 52px;font-size:13.8px;line-height:1.5;color:var(--texto)}
+
+/* =============== 11 · FECHAMENTO (bloco escuro com foto) =============== */
+.fim{position:relative;overflow:hidden;padding:92px 0 80px;text-align:center;background:var(--escuro)}
+.fim__bg{position:absolute;inset:0;z-index:0}
+.fim__bg img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;opacity:.5}
+.fim::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to bottom,rgba(31,26,23,.6) 0%,rgba(31,26,23,.3) 45%,rgba(31,26,23,.88) 100%)}
+.fim .wrap{position:relative;z-index:2}
+.fim .titulo{font-size:26px;color:var(--creme)}
+.fim .titulo em{display:block;color:var(--nude)}
+.fim .botao{margin-top:34px;box-shadow:0 0 10px rgba(0,0,0,.4),0 0 24px rgba(168,139,110,.25)}
+.rodape{background:var(--escuro);padding:44px 20px 150px;text-align:center}
+.rodape .logo{font-size:28px;color:var(--creme)}
+.rodape p{margin-top:22px;font-size:10px;line-height:1.6;letter-spacing:2.7px;text-transform:uppercase;color:rgba(247,241,232,.8)}
+
+/* =============== BARRA FLUTUANTE (vidro bege) =============== */
+.desfoque{position:fixed;left:0;right:0;bottom:0;height:170px;z-index:40;pointer-events:none;opacity:0;transition:opacity .4s}
+.desfoque i{position:absolute;inset:0}
+.desfoque i:nth-child(1){-webkit-backdrop-filter:blur(1px);backdrop-filter:blur(1px);-webkit-mask-image:linear-gradient(transparent 0%,#000 25%,#000 50%,transparent 75%);mask-image:linear-gradient(transparent 0%,#000 25%,#000 50%,transparent 75%)}
+.desfoque i:nth-child(2){-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);-webkit-mask-image:linear-gradient(transparent 25%,#000 50%,#000 75%,transparent 100%);mask-image:linear-gradient(transparent 25%,#000 50%,#000 75%,transparent 100%)}
+.desfoque i:nth-child(3){-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);-webkit-mask-image:linear-gradient(transparent 50%,#000 80%);mask-image:linear-gradient(transparent 50%,#000 80%)}
+.barra{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:50;width:min(338px,calc(100% - 28px));display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 24px;border-radius:1000px;
+  background:rgba(241,233,222,.72);border:1px solid rgba(110,86,67,.24);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 12px 34px -12px rgba(60,40,25,.35);
+  transform:translate(-50%,140%);opacity:0;transition:transform .5s cubic-bezier(.22,1,.36,1),opacity .4s}
+.barra .logo{font-size:19px;line-height:1.02;letter-spacing:.05em;white-space:normal;text-align:left;color:var(--titulo)}
+.barra .botao{width:auto;flex:0 0 auto;min-height:52px;padding:12px 20px;font-size:13.5px;letter-spacing:.4px;text-transform:none;box-shadow:0 6px 18px -6px rgba(110,86,67,.5)}
+.barra.ver,.desfoque.ver{opacity:1}
+.barra.ver{transform:translate(-50%,0)}
+
+/* =============== COMPUTADOR =============== */
+@media (min-width:960px){
+  .wrap{max-width:720px}
+  .topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(100vh,860px);text-align:left;align-items:center}
+  .topo__texto{max-width:600px;margin:0;padding:48px 40px 64px max(40px,7vw)}
+  .topo__logo{margin-bottom:44px}
+  .topo h1{font-size:50px;letter-spacing:-2px}
+  .topo__sub{font-size:19px;line-height:31px;max-width:520px}
+  .topo__info{margin-left:0}
+  .topo__cta{max-width:440px}
+  .topo__foto{position:absolute;right:0;top:0;bottom:0;width:52%;height:100%;max-height:none;margin:0;aspect-ratio:auto;
+    -webkit-mask-image:linear-gradient(to right,transparent 0,#000 30%),linear-gradient(to bottom,#000 70%,transparent 100%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(to right,transparent 0,#000 30%),linear-gradient(to bottom,#000 70%,transparent 100%);mask-composite:intersect}
+  .topo__foto img{object-position:50% 18%}
+  .titulo{font-size:30px}
+  .sentiu{padding:110px 0 100px}
+  .sentiu .titulo{font-size:32px}
+  .historia{padding:100px 0 110px}
+  .historia__grid{display:grid;grid-template-columns:1fr 300px;gap:48px;align-items:start}
+  .historia__foto{margin-top:0}
+  .frase{padding:100px 0 110px}
+  .frase__card{padding:56px 64px}
+  .frase__card .titulo{font-size:32px}
+  .painel{padding:40px 28px}
+  .noites{grid-template-columns:repeat(3,1fr)}
+  .workshop .wrap,.muda .wrap{max-width:1040px}
+  .muda{padding:100px 0}
+  .beneficios{grid-template-columns:1fr 1fr}
+  .beneficio{position:relative;top:0}
+  .quem-e{padding:100px 0}
+  .quem-e__painel{padding:60px 70px 40px}
+  .quem-e__painel .titulo{font-size:34px}
+  .lista{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+  .lista li:nth-last-child(2){border-bottom:0}
+  .preco{padding:100px 0}
+  .sou .wrap{max-width:960px;display:grid;grid-template-columns:360px 1fr;gap:64px;align-items:center}
+  .sou__foto{max-width:360px}
+  .sou__texto{margin-top:0}
+  .sou{padding:90px 0}
+  .duvidas{padding:90px 0}
+  .fim{padding:150px 0 130px}
+  .fim .titulo{font-size:36px}
+  .fim .botao{max-width:440px;margin-left:auto;margin-right:auto}
+  .barra{left:auto;right:28px;transform:translate(0,140%)}
+  .barra.ver{transform:translate(0,0)}
+  .desfoque{display:none}
+}
+@media (max-width:359px){
+  .topo h1{font-size:28px;letter-spacing:-1.1px}
+  .topo__sub{font-size:16.5px;line-height:26px}
+  .topo__info{letter-spacing:2px}
+  .preco__valor{font-size:56px}
+  .barra{padding-left:18px}
+  .barra .logo{font-size:17px}
+  .barra .botao{padding:11px 14px;font-size:12.5px}
+  .sou__nome{font-size:33px}
+}
+@media (prefers-reduced-motion:reduce){
+  .botao::before{animation:none;opacity:0}
+  .js .rv{opacity:1;filter:none;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- 1 · TOPO -->
+<header class="topo" id="topo">
+  <div class="topo__texto">
+    <a class="logo topo__logo" href="#topo" aria-label="Noelle Lourenzo">Noelle Lourenzo</a>
+    <h1>Por que você continua repetindo <em>o que prometeu mudar?</em></h1>
+    <p class="topo__sub">Workshop De Volta ao Lar: 3 noites ao vivo para a mulher que é <b>forte por fora, mas está esgotada por dentro</b>, e quer entender <b>de onde vêm os ciclos que se repetem na vida dela.</b></p>
+    <p class="topo__info">18, 19 e 20 de dezembro · 19h · online · R$17</p>
+    <a class="botao topo__cta" id="cta-topo" href="https://payfast.greenn.com.br/s7nhwck"><span>Quero minha vaga</span></a>
+  </div>
+  <div class="topo__foto">
+    <img src="img/topo-640.webp" srcset="img/topo-640.webp 640w, img/topo-1066.webp 1066w" sizes="(min-width: 960px) 52vw, 100vw" width="640" height="960" alt="Noelle Lourenzo, de blazer branco e blusa preta, olhando para a câmera" fetchpriority="high">
+  </div>
+</header>
+
+<main>
+
+<!-- 2 · VOCÊ JÁ SENTIU ISSO? -->
+<section class="sentiu" aria-labelledby="t-sentiu">
+  <div class="wrap">
+    <p class="rotulo rv">Você já sentiu isso?</p>
+    <h2 class="titulo rv" id="t-sentiu">Quando o compromisso é com você, <em>você adia.</em></h2>
+    <p class="corpo rv">Você dá conta de todo mundo. Mas tem coisas que voltam, por mais que você tente mudar: a briga que se repete no relacionamento, a dieta que começa toda segunda, a culpa quando descansa.</p>
+    <div class="citacao rv"><p>E um dia você se pega fazendo exatamente o que jurou nunca fazer.</p></div>
+  </div>
+</section>
+
+<!-- 3 · A MINHA HISTÓRIA -->
+<section class="historia areia" aria-labelledby="t-historia">
+  <div class="wrap">
+    <div class="historia__grid">
+      <div>
+        <p class="rotulo rv">A minha história</p>
+        <h2 class="titulo rv" id="t-historia">Antes da mulher que você vê hoje, <em>existiu uma menina que precisou sobreviver.</em></h2>
+        <p class="corpo rv">Eu cresci em meio à instabilidade, à violência e à escassez. Fui mãe cedo e vivi perdas profundas. Por causa de uma ferida de abandono, aceitei por muito tempo menos do que merecia, inclusive relacionamentos que me machucavam.</p>
+        <div class="destaque rv"><p>Por muitos anos tentei mudar os resultados sem tratar a raiz.</p></div>
+      </div>
+      <figure class="historia__foto rv" style="margin-left:0;margin-right:0">
+        <img src="img/historia-720.webp" width="720" height="1080" loading="lazy" decoding="async" alt="Noelle Lourenzo, de trench coat, olhando para o lado">
+      </figure>
+    </div>
+    <div class="virada">
+      <span class="etiqueta etiqueta--contorno rv">A virada</span>
+      <h2 class="titulo rv">Até que fui encontrada por Jesus, e na paternidade de Deus <em>a minha identidade foi restaurada.</em></h2>
+      <p class="corpo rv" style="margin-top:22px">Eu entendi que a minha história não precisava terminar onde começou.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · BLOCO DE FRASE -->
+<section class="frase" aria-label="A raiz">
+  <div class="wrap">
+    <div class="frase__card rv">
+      <h2 class="titulo">A gente passa anos podando galhos <em>enquanto a raiz continua lá.</em></h2>
+      <p class="corpo">Você muda a forma de conversar, e a briga volta. O padrão começou antes, nas feridas da infância e no que você aprendeu em casa. Enquanto ninguém olha para ele, ele continua decidindo por você.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · O WORKSHOP -->
+<section class="workshop" aria-labelledby="t-workshop">
+  <div class="wrap">
+    <div class="cabeca">
+      <span class="etiqueta rv">O workshop</span>
+      <h2 class="titulo rv" id="t-workshop">O que vamos ver <em>em cada noite.</em></h2>
+    </div>
+    <div class="painel">
+      <div class="noites">
+        <article class="noite rv">
+          <p class="noite__rot">Noite</p>
+          <p class="noite__num">01</p>
+          <p class="noite__data">18 de dezembro</p>
+          <h3>A raiz que ninguém te contou.</h3>
+          <p class="noite__desc">Por que você repete os mesmos ciclos e como as feridas emocionais conduzem as suas escolhas até hoje.</p>
+        </article>
+        <article class="noite rv" style="--d:80ms">
+          <p class="noite__rot">Noite</p>
+          <p class="noite__num">02</p>
+          <p class="noite__data">19 de dezembro</p>
+          <h3>Os seus padrões, com nome.</h3>
+          <p class="noite__desc">Como reconhecer as suas feridas e as lealdades da sua família. No final, um exercício para você enxergar o que se repete na sua vida.</p>
+        </article>
+        <article class="noite rv" style="--d:160ms">
+          <p class="noite__rot">Noite</p>
+          <p class="noite__num">03</p>
+          <p class="noite__data">20 de dezembro</p>
+          <h3>Por que você sabe o que fazer, mas não consegue viver isso.</h3>
+          <p class="noite__desc">O caminho da ferida até a identidade, e um mapa para começar uma nova história, com fé.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · O QUE MUDA EM VOCÊ -->
+<section class="muda areia" aria-labelledby="t-muda">
+  <div class="wrap">
+    <div class="cabeca">
+      <span class="etiqueta rv">O que muda em você</span>
+      <h2 class="titulo rv" id="t-muda">Em 3 noites, você sai com algo que talvez nunca tenha tido: <em>clareza sobre a sua própria história.</em></h2>
+    </div>
+    <div class="painel">
+      <div class="beneficios">
+        <div class="beneficio" style="--i:0"><span class="beneficio__icone" aria-hidden="true">I</span><p>Entender por que você aceita o que aceita.</p></div>
+        <div class="beneficio" style="--i:1"><span class="beneficio__icone" aria-hidden="true">II</span><p>Dar nome aos seus padrões no relacionamento, na autoestima, no dinheiro e na maternidade.</p></div>
+        <div class="beneficio" style="--i:2"><span class="beneficio__icone" aria-hidden="true">III</span><p>Parar de repetir a dor da sua família.</p></div>
+        <div class="beneficio" style="--i:3"><span class="beneficio__icone" aria-hidden="true">IV</span><p>Saber por onde recomeçar.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · PARA QUEM É -->
+<section class="quem-e" aria-labelledby="t-quem-e">
+  <div class="wrap">
+    <div class="quem-e__painel">
+      <p class="rotulo rv">Para quem é</p>
+      <h2 class="titulo rv" id="t-quem-e">Este workshop <b>é para você se:</b></h2>
+      <ul class="lista">
+        <li class="rv"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2.5" y="2.5" width="15" height="15" rx="2.5"/><path d="M6 10.2l2.7 2.7L14.2 7"/></svg>Você vive cansada, mesmo quando tudo por fora parece em ordem.</li>
+        <li class="rv"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2.5" y="2.5" width="15" height="15" rx="2.5"/><path d="M6 10.2l2.7 2.7L14.2 7"/></svg>Você repete no relacionamento o que viu em casa.</li>
+        <li class="rv"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2.5" y="2.5" width="15" height="15" rx="2.5"/><path d="M6 10.2l2.7 2.7L14.2 7"/></svg>Você sente culpa quando descansa ou quando diz não.</li>
+        <li class="rv"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2.5" y="2.5" width="15" height="15" rx="2.5"/><path d="M6 10.2l2.7 2.7L14.2 7"/></svg>Você começa muita coisa e não termina.</li>
+        <li class="rv"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2.5" y="2.5" width="15" height="15" rx="2.5"/><path d="M6 10.2l2.7 2.7L14.2 7"/></svg>Você cresceu numa casa ferida e não quer que os seus filhos herdem isso.</li>
+        <li class="rv"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2.5" y="2.5" width="15" height="15" rx="2.5"/><path d="M6 10.2l2.7 2.7L14.2 7"/></svg>Você é cristã e quer olhar para as suas feridas com fé.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · PREÇO -->
+<section class="preco areia" id="vaga" aria-labelledby="t-preco">
+  <div class="wrap">
+    <div class="preco__card rv">
+      <p class="preco__rot" id="t-preco">Workshop De Volta ao Lar · 3 noites ao vivo</p>
+      <p class="preco__valor">R$17</p>
+      <!-- PENDENTE (retirado da versão pública em 2026-12-10): linha das formas de pagamento "[A CONFIRMAR: Pix e cartão?]". Voltar aqui, como <p class="preco__linha">, quando o dono responder. -->
+      <a class="botao botao--pilula" href="https://payfast.greenn.com.br/s7nhwck"><span>Quero minha vaga</span></a>
+      <div class="preco__sep"></div>
+      <p class="preco__nota">Na última noite eu vou apresentar a Comunidade Até Você Florescer | O Processo, o meu acompanhamento de 1 ano. Te conto antes para você vir tranquila: o convite é só para quem quiser continuar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · QUEM SOU EU -->
+<section class="sou" aria-labelledby="t-sou">
+  <div class="wrap">
+    <div class="sou__foto rv"><img src="img/noelle-circulo-640.webp" width="640" height="640" loading="lazy" decoding="async" alt="Noelle Lourenzo sorrindo, de blazer branco, diante de uma fonte"></div>
+    <div class="sou__texto">
+      <p class="rotulo rv">Quem sou eu</p>
+      <h2 class="sou__nome rv" id="t-sou">Noelle <em>Lourenzo</em></h2>
+      <p class="sou__cred rv">Mentora de mulheres · Mãe · Cristã</p>
+      <p class="sou__bio rv">Noelle ajuda mulheres a curar feridas emocionais, romper ciclos familiares e reconstruir a identidade e os relacionamentos. É a primeira da linhagem dela a interromper esses ciclos e ensina a partir do que viveu. A assinatura dela: <em>até mim, mas não através de mim.</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · DÚVIDAS FREQUENTES -->
+<section class="duvidas areia" aria-labelledby="t-duvidas">
+  <div class="wrap">
+    <div class="cabeca"><h2 class="etiqueta etiqueta--escura rv" id="t-duvidas">Dúvidas frequentes</h2></div>
+    <div class="faq">
+      <details class="rv"><summary><span class="faq__q" aria-hidden="true">?</span><span class="faq__t">Preciso ser casada?</span><span class="faq__mais" aria-hidden="true">+</span></summary>
+        <p class="faq__r">Não. O workshop fala de relacionamentos, e também de autoestima, família e escolhas. Vale para quem é casada, solteira ou está recomeçando.</p></details>
+      <!-- PENDENTE (retirada da versão pública em 2026-12-10): pergunta "E se eu não puder assistir ao vivo?", resposta "[INSERIR: vai ter gravação?]". Voltar aqui quando o dono responder se vai ter gravação. -->
+      <!-- PENDENTE (marcador retirado em 2026-12-10): "[A CONFIRMAR: como a Greenn entrega]" ao fim da resposta abaixo. Confirmar com o dono como a Greenn entrega o acesso ao grupo. -->
+      <details class="rv"><summary><span class="faq__q" aria-hidden="true">?</span><span class="faq__t">Como recebo o acesso?</span><span class="faq__mais" aria-hidden="true">+</span></summary>
+        <p class="faq__r">Depois do pagamento, você entra no grupo do WhatsApp do workshop, e o link de cada noite chega por lá.</p></details>
+      <details class="rv"><summary><span class="faq__q" aria-hidden="true">?</span><span class="faq__t">Vai ter venda no final?</span><span class="faq__mais" aria-hidden="true">+</span></summary>
+        <p class="faq__r">Vai ter um convite para a Comunidade Até Você Florescer | O Processo, para quem quiser continuar. Ninguém é obrigada a entrar.</p></details>
+      <!-- PENDENTE (retirada da versão pública em 2026-12-10): pergunta "Quais formas de pagamento?", resposta "[A CONFIRMAR]". Voltar aqui quando o dono responder. -->
+    </div>
+  </div>
+</section>
+
+<!-- 11 · FECHAMENTO -->
+<section class="fim" id="fim" aria-labelledby="t-fim">
+  <div class="fim__bg" aria-hidden="true">
+    <img src="img/parque-720.webp" srcset="img/parque-720.webp 720w, img/parque-1066.webp 1066w" sizes="100vw" width="720" height="1080" loading="lazy" decoding="async" alt="">
+  </div>
+  <div class="wrap">
+    <h2 class="titulo rv" id="t-fim">A história que chegou até você <em>pode terminar em você.</em></h2>
+    <a class="botao rv" id="cta-fim" href="https://payfast.greenn.com.br/s7nhwck"><span>Quero minha vaga</span></a>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <span class="logo">Noelle Lourenzo</span>
+  <p>Noelle Lourenzo · © 2026 · Todos os direitos reservados</p>
+</footer>
+
+<!-- BARRA FLUTUANTE (aparece depois do botão do topo, some no fechamento) -->
+<div class="desfoque" aria-hidden="true"><i></i><i></i><i></i></div>
+<nav class="barra" aria-label="Garantir vaga">
+  <span class="logo" aria-hidden="true">Noelle<br>Lourenzo</span>
+  <a class="botao botao--pilula" href="https://payfast.greenn.com.br/s7nhwck"><span>Quero minha vaga · R$17</span></a>
+</nav>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+  var barra=document.querySelector('.barra'),desf=document.querySelector('.desfoque');
+  var topoVisivel=true,fimVisivel=false;
+  function atualiza(){var v=!topoVisivel&&!fimVisivel;barra.classList.toggle('ver',v);desf.classList.toggle('ver',v)}
+  new IntersectionObserver(function(es){topoVisivel=es[0].isIntersecting;atualiza()}).observe(document.getElementById('cta-topo'));
+  new IntersectionObserver(function(es){fimVisivel=es[0].isIntersecting;atualiza()}).observe(document.getElementById('fim'));
+})();
+</script>
+</body>
+</html>
